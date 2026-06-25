@@ -25,7 +25,7 @@ class MultiScaleFrequencyDecomposition(nn.Module):
 
     def forward(self, x):
         B, H_freq, W_freq, C = x.shape
-        scale_sizes = [int(H_freq * 0.3), int(H_freq * 0.3), H_freq - int(H_freq * 0.3) - int(H_freq * 0.3)]
+        scale_sizes = [int(H_freq * 0.2), int(H_freq * 0.3), H_freq - int(H_freq * 0.2) - int(H_freq * 0.3)]
         processed_scales = []
         start = 0
         for i in range(self.num_scales):
