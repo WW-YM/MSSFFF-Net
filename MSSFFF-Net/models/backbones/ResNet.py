@@ -5,7 +5,7 @@ from torch.distributions import Bernoulli
 from complexPyTorch.complexLayers import ComplexLinear
 
 
-# --------------------------- 修复复数批归一化层 ---------------------------
+# --------------------------- 复数批归一化层 ---------------------------
 class FixedComplexBatchNorm2d(nn.Module):
 
     def __init__(self, num_features, eps=1e-5, momentum=0.1):
@@ -189,7 +189,7 @@ class SpatialFreqFusion(nn.Module):
         return fused
 
 
-# --------------------------- 3. C--------------------------
+# --------------------------- 3.--------------------------
 class CSBlock(nn.Module):
     """Compact Split-Attention模块"""
 
